@@ -1,0 +1,98 @@
+2025-09-04 19:19:39,855 - INFO - 开始运行测试...
+2025-09-04 19:19:39,856 - INFO - 测试日期时间解析功能...
+2025-09-04 19:19:39,858 - INFO - ✅ 2025_01_09_10_30_内录_会议模式_录音_1 -> 2025-01-09 10:30:00 (周四)
+2025-09-04 19:19:39,858 - INFO - ✅ 2025_09_04_11_23_内录_会议模式_录音 -> 2025-09-04 11:23:00 (周四)
+2025-09-04 19:19:39,859 - INFO - ❌ invalid_filename -> 解析失败
+2025-09-04 19:19:39,859 - ERROR - 日期时间解析错误: 2025_13_45_25_70_内录_会议模式_录音, month must be in 1..12
+2025-09-04 19:19:39,859 - INFO - ❌ 2025_13_45_25_70_内录_会议模式_录音 -> 解析失败
+2025-09-04 19:19:39,859 - INFO - 测试课程匹配功能...
+2025-09-04 19:19:39,872 - INFO - ✅ 2025-01-09 10:30 -> DASE7503 Robotic system integration
+2025-09-04 19:19:39,874 - INFO - ✅ 2025-01-09 15:30 -> DASE7507-1A Frontiers in robotics and intelligent systems
+2025-09-04 19:19:39,874 - INFO - ✅ 2025-01-09 19:30 -> DASE7501-1A Robot modelling, planning and control
+2025-09-04 19:19:39,875 - INFO - ✅ 2025-01-10 15:30 -> DASE7137-1A Virtual reality and applications
+2025-09-04 19:19:39,875 - INFO - ✅ 2025-01-10 19:30 -> CIVL7023 Industrialized construction with automation and robotics
+2025-09-04 19:19:39,876 - ERROR - ❌ 2025-01-09 12:00 -> 期望: None, 实际: DASE7503 Robotic system integration
+2025-09-04 19:19:39,876 - INFO - 测试目录创建功能...
+2025-09-04 19:19:39,883 - INFO - ✅ 目录结构创建成功: DASE7503 Robotic system integration
+2025-09-04 19:19:39,886 - INFO - 开始集成测试...
+2025-09-04 19:19:39,886 - INFO - 创建测试目录: /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_o_l8697w
+2025-09-04 19:19:39,890 - INFO - 创建测试文件夹: 2025_01_09_10_30_内录_会议模式_录音_1
+2025-09-04 19:19:39,893 - INFO - 创建测试文件夹: 2025_01_09_15_30_内录_会议模式_录音_2
+2025-09-04 19:19:39,904 - INFO - 创建测试文件夹: 2025_01_09_19_30_内录_会议模式_录音_3
+2025-09-04 19:19:39,906 - INFO - 创建测试文件夹: 2025_01_10_15_30_内录_会议模式_录音_4
+2025-09-04 19:19:39,908 - INFO - 创建测试文件夹: 2025_01_10_19_30_内录_会议模式_录音_5
+2025-09-04 19:19:39,908 - INFO - 开始整理课堂笔记...
+2025-09-04 19:19:39,909 - INFO - 处理录音文件夹: 2025_01_09_19_30_内录_会议模式_录音_3
+2025-09-04 19:19:39,909 - INFO - 课程 DASE7501-1A Robot modelling, planning and control 找到 2 个文件
+2025-09-04 19:19:39,909 - INFO - 处理录音文件夹: 2025_01_10_15_30_内录_会议模式_录音_4
+2025-09-04 19:19:39,910 - INFO - 课程 DASE7137-1A Virtual reality and applications 找到 2 个文件
+2025-09-04 19:19:39,910 - INFO - 处理录音文件夹: 2025_01_09_15_30_内录_会议模式_录音_2
+2025-09-04 19:19:39,910 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 19:19:39,911 - INFO - 处理录音文件夹: 2025_01_10_19_30_内录_会议模式_录音_5
+2025-09-04 19:19:39,911 - INFO - 课程 CIVL7023 Industrialized construction with automation and robotics 找到 2 个文件
+2025-09-04 19:19:39,911 - INFO - 处理录音文件夹: 2025_01_09_10_30_内录_会议模式_录音_1
+2025-09-04 19:19:39,912 - INFO - 课程 DASE7503 Robotic system integration 找到 2 个文件
+2025-09-04 19:19:39,912 - INFO - 正在整理课程: DASE7501-1A Robot modelling, planning and control
+2025-09-04 19:19:39,915 - INFO - 移动文件: 2025_01_09_19_30_内录_会议模式_录音_3.wav -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7501-1A Robot modelling, planning and control/raw_data/wav/2025_01_09_19_30_内录_会议模式_录音_3.wav
+2025-09-04 19:19:39,915 - INFO - 移动文件: 2025_01_09_19_30_内录_会议模式_录音_3.txt -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7501-1A Robot modelling, planning and control/raw_data/txt/2025_01_09_19_30_内录_会议模式_录音_3.txt
+2025-09-04 19:19:39,916 - INFO - 课程 DASE7501-1A Robot modelling, planning and control 整理完成
+2025-09-04 19:19:39,916 - INFO - 正在整理课程: DASE7137-1A Virtual reality and applications
+2025-09-04 19:19:39,918 - INFO - 移动文件: 2025_01_10_15_30_内录_会议模式_录音_4.txt -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7137-1A Virtual reality and applications/raw_data/txt/2025_01_10_15_30_内录_会议模式_录音_4.txt
+2025-09-04 19:19:39,922 - INFO - 移动文件: 2025_01_10_15_30_内录_会议模式_录音_4.wav -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7137-1A Virtual reality and applications/raw_data/wav/2025_01_10_15_30_内录_会议模式_录音_4.wav
+2025-09-04 19:19:39,923 - INFO - 课程 DASE7137-1A Virtual reality and applications 整理完成
+2025-09-04 19:19:39,924 - INFO - 正在整理课程: DASE7507-1A Frontiers in robotics and intelligent systems
+2025-09-04 19:19:39,927 - INFO - 移动文件: 2025_01_09_15_30_内录_会议模式_录音_2.txt -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_01_09_15_30_内录_会议模式_录音_2.txt
+2025-09-04 19:19:39,933 - INFO - 移动文件: 2025_01_09_15_30_内录_会议模式_录音_2.wav -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_01_09_15_30_内录_会议模式_录音_2.wav
+2025-09-04 19:19:39,933 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 整理完成
+2025-09-04 19:19:39,933 - INFO - 正在整理课程: CIVL7023 Industrialized construction with automation and robotics
+2025-09-04 19:19:39,935 - INFO - 移动文件: 2025_01_10_19_30_内录_会议模式_录音_5.wav -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/CIVL7023 Industrialized construction with automation and robotics/raw_data/wav/2025_01_10_19_30_内录_会议模式_录音_5.wav
+2025-09-04 19:19:39,936 - INFO - 移动文件: 2025_01_10_19_30_内录_会议模式_录音_5.txt -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/CIVL7023 Industrialized construction with automation and robotics/raw_data/txt/2025_01_10_19_30_内录_会议模式_录音_5.txt
+2025-09-04 19:19:39,937 - INFO - 课程 CIVL7023 Industrialized construction with automation and robotics 整理完成
+2025-09-04 19:19:39,938 - INFO - 正在整理课程: DASE7503 Robotic system integration
+2025-09-04 19:19:39,941 - INFO - 移动文件: 2025_01_09_10_30_内录_会议模式_录音_1.wav -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7503 Robotic system integration/raw_data/wav/2025_01_09_10_30_内录_会议模式_录音_1.wav
+2025-09-04 19:19:39,942 - INFO - 移动文件: 2025_01_09_10_30_内录_会议模式_录音_1.txt -> /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_target_loy90rbq/DASE7503 Robotic system integration/raw_data/txt/2025_01_09_10_30_内录_会议模式_录音_1.txt
+2025-09-04 19:19:39,942 - INFO - 课程 DASE7503 Robotic system integration 整理完成
+2025-09-04 19:19:39,943 - INFO - 已清理源目录: /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_o_l8697w/2025_01_09_19_30_内录_会议模式_录音_3
+2025-09-04 19:19:39,944 - INFO - 已清理源目录: /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_o_l8697w/2025_01_10_15_30_内录_会议模式_录音_4
+2025-09-04 19:19:39,946 - INFO - 已清理源目录: /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_o_l8697w/2025_01_09_15_30_内录_会议模式_录音_2
+2025-09-04 19:19:39,948 - INFO - 已清理源目录: /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_o_l8697w/2025_01_10_19_30_内录_会议模式_录音_5
+2025-09-04 19:19:39,958 - INFO - 已清理源目录: /var/folders/fw/0snqpf3556b727q21jpq7v540000gn/T/lecture_test_o_l8697w/2025_01_09_10_30_内录_会议模式_录音_1
+2025-09-04 19:19:39,959 - INFO - 整理完成! 成功处理 5/5 个课程
+2025-09-04 19:19:39,959 - INFO - ✅ 集成测试成功!
+2025-09-04 19:19:39,962 - INFO - 课程 DASE7503 Robotic system integration: 1 个txt文件, 1 个wav文件
+2025-09-04 19:19:39,964 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems: 1 个txt文件, 1 个wav文件
+2025-09-04 19:19:39,966 - INFO - 课程 DASE7501-1A Robot modelling, planning and control: 1 个txt文件, 1 个wav文件
+2025-09-04 19:19:39,967 - INFO - 课程 DASE7137-1A Virtual reality and applications: 1 个txt文件, 1 个wav文件
+2025-09-04 19:19:39,971 - INFO - 课程 CIVL7023 Industrialized construction with automation and robotics: 1 个txt文件, 1 个wav文件
+2025-09-04 19:19:40,008 - INFO - 所有测试完成!
+2025-09-04 19:21:33,414 - INFO - 开始整理课堂笔记...
+2025-09-04 19:21:33,415 - INFO - 处理录音文件夹: 2025_09_04_16_31_内录_会议模式_录音
+2025-09-04 19:21:33,417 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 19:21:33,417 - INFO - 处理录音文件夹: 2025_09_04_11_23_内录_会议模式_录音
+2025-09-04 19:21:33,417 - INFO - 课程 DASE7503 Robotic system integration 找到 2 个文件
+2025-09-04 19:21:33,417 - INFO - 处理录音文件夹: 2025_09_04_17_06_内录_会议模式_录音
+2025-09-04 19:21:33,417 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 19:21:33,417 - INFO - 处理录音文件夹: 2025_09_04_10_25_内录_会议模式_录音_1
+2025-09-04 19:21:33,418 - INFO - 课程 DASE7503 Robotic system integration 找到 2 个文件
+2025-09-04 19:21:33,418 - INFO - 处理录音文件夹: 2025_09_04_15_02_内录_会议模式_录音
+2025-09-04 19:21:33,418 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 19:21:33,418 - INFO - 正在整理课程: DASE7507-1A Frontiers in robotics and intelligent systems
+2025-09-04 19:21:33,419 - INFO - 移动文件: 2025_09_04_16_31_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_09_04_16_31_内录_会议模式_录音.wav
+2025-09-04 19:21:33,421 - INFO - 移动文件: 2025_09_04_16_31_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_09_04_16_31_内录_会议模式_录音.txt
+2025-09-04 19:21:33,422 - INFO - 移动文件: 2025_09_04_17_06_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_09_04_17_06_内录_会议模式_录音.txt
+2025-09-04 19:21:33,423 - INFO - 移动文件: 2025_09_04_17_06_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_09_04_17_06_内录_会议模式_录音.wav
+2025-09-04 19:21:33,427 - INFO - 移动文件: 2025_09_04_15_02_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_09_04_15_02_内录_会议模式_录音.wav
+2025-09-04 19:21:33,429 - INFO - 移动文件: 2025_09_04_15_02_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_09_04_15_02_内录_会议模式_录音.txt
+2025-09-04 19:21:33,429 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 整理完成
+2025-09-04 19:21:33,429 - INFO - 正在整理课程: DASE7503 Robotic system integration
+2025-09-04 19:21:33,430 - INFO - 移动文件: 2025_09_04_11_23_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/wav/2025_09_04_11_23_内录_会议模式_录音.wav
+2025-09-04 19:21:33,430 - INFO - 移动文件: 2025_09_04_11_23_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/txt/2025_09_04_11_23_内录_会议模式_录音.txt
+2025-09-04 19:21:33,430 - INFO - 移动文件: 2025_09_04_10_25_内录_会议模式_录音_1.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/wav/2025_09_04_10_25_内录_会议模式_录音_1.wav
+2025-09-04 19:21:33,431 - INFO - 移动文件: 2025_09_04_10_25_内录_会议模式_录音_1.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/txt/2025_09_04_10_25_内录_会议模式_录音_1.txt
+2025-09-04 19:21:33,431 - INFO - 课程 DASE7503 Robotic system integration 整理完成
+2025-09-04 19:21:33,431 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_16_31_内录_会议模式_录音
+2025-09-04 19:21:33,431 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_11_23_内录_会议模式_录音
+2025-09-04 19:21:33,432 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_17_06_内录_会议模式_录音
+2025-09-04 19:21:33,432 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_10_25_内录_会议模式_录音_1
+2025-09-04 19:21:33,433 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_15_02_内录_会议模式_录音
+2025-09-04 19:21:33,433 - INFO - 整理完成! 成功处理 2/2 个课程
