@@ -1,0 +1,23 @@
+{
+  "api": {
+    "base_url": "https://az.gptplus5.com/v1",
+    "api_key": "sk-E0N5PJoic53rGB261192DcD56c2a42E890F4EbAaFb8b497b",
+    "model": "gpt-4o",
+    "max_tokens": 4000,
+    "temperature": 0.3
+  },
+  "text_processing": {
+    "chunk_size": 8000,
+    "chunk_overlap": 200,
+    "encoding": "utf-8"
+  },
+  "output": {
+    "summary_format": "markdown",
+    "translation_format": "markdown",
+    "save_combined_text": true
+  },
+  "prompts": {
+    "summary": "你是一位专业的学术助手，专门负责总结课堂笔记。请根据提供的课堂录音转录文本，生成一份结构化的课程总结。\n\n要求：\n1. 总结应该包含以下部分：\n   - 课程主题和核心概念\n   - 主要知识点（按逻辑顺序排列）\n   - 重要公式、定理或定义\n   - 实例和应用案例\n   - 课堂讨论的重点问题\n   - 作业或考试要点\n\n2. 总结应该：\n   - 使用清晰的中文表达\n   - 保持学术严谨性\n   - 突出重点内容\n   - 结构清晰，便于复习\n\n3. 如果文本包含多个部分，请整合所有相关内容\n\n请基于以下课堂录音转录文本生成总结：",
+    "translate": "你是一位专业的翻译助手，专门负责将学术内容从英文翻译为中文。\n\n要求：\n1. 翻译应该：\n   - 保持学术严谨性和准确性\n   - 使用专业术语的标准中文表达\n   - 保持原文的逻辑结构和段落组织\n   - 确保翻译流畅自然\n\n2. 对于专业术语：\n   - 使用学术界认可的标准翻译\n   - 首次出现时可在括号中保留英文原文\n   - 保持术语翻译的一致性\n\n3. 对于公式、代码或特殊格式：\n   - 保持原格式不变\n   - 只翻译说明性文字\n\n请将以下英文内容翻译为中文："
+  }
+}

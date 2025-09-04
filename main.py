@@ -243,23 +243,128 @@ class LectureOrganizer:
         logger.info(f"整理完成! 成功处理 {success_count}/{len(organized_files)} 个课程")
         return success_count == len(organized_files)
     
-    # 为AI总结功能预留的接口
-    def generate_course_summary(self, course_name: str) -> str:
+    def process_course_with_ai(self, course_name: str, ai_agent, 
+                              processing_manager=None, session_date: str = None) -> bool:
         """
-        生成课程总结 (预留接口)
-        未来将使用大模型对txt文件进行总结
+        使用AI处理课程文件（支持断点续存）
+        
+        Args:
+            course_name: 课程名称
+            ai_agent: AI代理实例
+            processing_manager: 处理状态管理器
+            session_date: 课程日期
+            
+        Returns:
+            bool: 处理是否成功
         """
-        logger.info(f"生成课程总结: {course_name} (功能待实现)")
-        return f"课程 {course_name} 的总结功能正在开发中..."
+        try:
+            course_dir = self.target_path / course_name
+            txt_dir = course_dir / "raw_data" / "txt"
+            
+            if not txt_dir.exists():
+                logger.warning(f"课程 {course_name} 没有txt文件")
+                return False
+            
+            # 获取所有txt文件
+            txt_files = list(txt_dir.glob("*.txt"))
+            if not txt_files:
+                logger.warning(f"课程 {course_name} 没有txt文件")
+                return False
+            
+            # 如果没有提供session_date，尝试从文件名中提取
+            if not session_date:
+                session_date = self._extract_date_from_files(txt_files)
+            
+            logger.info(f"开始AI处理课程 {course_name}，日期: {session_date}，共 {len(txt_files)} 个txt文件")
+            
+            # 检查是否可以恢复处理
+            can_resume = False
+            if processing_manager:
+                can_resume = processing_manager.can_resume_processing(course_name, session_date)
+                if can_resume:
+                    logger.info(f"发现未完成的处理会话，尝试恢复: {course_name}_{session_date}")
+                else:
+                    # 开始新的处理会话
+                    processing_manager.start_processing(course_name, session_date, txt_files)
+            
+            # 使用AI处理文件
+            results = ai_agent.process_course_files(course_name, txt_files, session_date)
+            
+            # 更新处理状态
+            if processing_manager:
+                processing_manager.update_processing_step(
+                    course_name, session_date, "saving_results",
+                    summary_generated=bool(results.get("summary")),
+                    translation_generated=bool(results.get("translation"))
+                )
+            
+            # 保存结果
+            success = ai_agent.save_results(course_name, results, course_dir)
+            
+            # 完成处理状态
+            if processing_manager:
+                processing_manager.complete_processing(course_name, session_date, success)
+            
+            if success:
+                logger.info(f"课程 {course_name} AI处理完成")
+            else:
+                logger.error(f"课程 {course_name} AI处理失败")
+            
+            return success
+            
+        except Exception as e:
+            logger.error(f"AI处理课程 {course_name} 时出错: {e}")
+            # 标记处理失败
+            if processing_manager and session_date:
+                processing_manager.complete_processing(course_name, session_date, False)
+            return False
     
-    def process_all_course_summaries(self) -> Dict[str, str]:
+    def _extract_date_from_files(self, txt_files: List[Path]) -> str:
         """
-        处理所有课程的总结 (预留接口)
+        从文件名中提取日期
+        
+        Args:
+            txt_files: txt文件列表
+            
+        Returns:
+            str: 提取的日期，格式为YYYY-MM-DD
         """
-        summaries = {}
+        import re
+        from datetime import datetime
+        
+        for txt_file in txt_files:
+            # 尝试从文件名中提取日期
+            pattern = r'(\d{4})_(\d{2})_(\d{2})_(\d{2})_(\d{2})'
+            match = re.search(pattern, txt_file.name)
+            
+            if match:
+                year, month, day, hour, minute = map(int, match.groups())
+                return f"{year}-{month:02d}-{day:02d}"
+        
+        # 如果没有找到日期，使用当前日期
+        return datetime.now().strftime("%Y-%m-%d")
+    
+    def process_all_courses_with_ai(self, ai_agent) -> Dict[str, bool]:
+        """
+        使用AI处理所有课程
+        
+        Args:
+            ai_agent: AI代理实例
+            
+        Returns:
+            Dict[str, bool]: 每个课程的处理结果
+        """
+        results = {}
+        
         for course_name in self.course_schedule.keys():
-            summaries[course_name] = self.generate_course_summary(course_name)
-        return summaries
+            course_dir = self.target_path / course_name
+            if course_dir.exists():
+                results[course_name] = self.process_course_with_ai(course_name, ai_agent)
+            else:
+                logger.info(f"课程 {course_name} 目录不存在，跳过AI处理")
+                results[course_name] = False
+        
+        return results
 
 
 def main():

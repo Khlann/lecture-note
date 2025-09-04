@@ -96,3 +96,290 @@
 2025-09-04 19:21:33,432 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_10_25_内录_会议模式_录音_1
 2025-09-04 19:21:33,433 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_15_02_内录_会议模式_录音
 2025-09-04 19:21:33,433 - INFO - 整理完成! 成功处理 2/2 个课程
+2025-09-04 19:41:42,725 - INFO - 配置已从文件加载: ai_config.json
+2025-09-04 19:41:49,059 - ERROR - 程序错误: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+2025-09-04 19:43:51,396 - INFO - 配置已从文件加载: ai_config.json
+2025-09-04 19:43:59,562 - INFO - 开始AI处理课程 DASE7503 Robotic system integration，共 2 个txt文件
+2025-09-04 19:43:59,563 - INFO - 开始处理课程: DASE7503 Robotic system integration
+2025-09-04 19:43:59,565 - INFO - 合并文本长度: 33923 字符
+2025-09-04 19:43:59,565 - INFO - 开始生成课程总结...
+2025-09-04 19:43:59,565 - INFO - 文本已分割为 5 个块
+2025-09-04 19:43:59,565 - INFO - 处理第 1/5 个文本块...
+2025-09-04 19:44:09,915 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:44:09,949 - INFO - API调用成功，返回内容长度: 846
+2025-09-04 19:44:09,949 - INFO - 处理第 2/5 个文本块...
+2025-09-04 19:44:21,632 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:44:21,637 - INFO - API调用成功，返回内容长度: 839
+2025-09-04 19:44:21,637 - INFO - 处理第 3/5 个文本块...
+2025-09-04 19:44:34,895 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:44:34,904 - INFO - API调用成功，返回内容长度: 944
+2025-09-04 19:44:34,905 - INFO - 处理第 4/5 个文本块...
+2025-09-04 19:44:42,432 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:44:42,437 - INFO - API调用成功，返回内容长度: 869
+2025-09-04 19:44:42,438 - INFO - 处理第 5/5 个文本块...
+2025-09-04 19:44:49,767 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:44:49,770 - INFO - API调用成功，返回内容长度: 717
+2025-09-04 19:45:04,616 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:45:04,732 - INFO - API调用成功，返回内容长度: 1358
+2025-09-04 19:45:04,733 - INFO - 开始翻译文本...
+2025-09-04 19:45:04,734 - INFO - 文本已分割为 5 个块
+2025-09-04 19:45:04,735 - INFO - 翻译第 1/5 个文本块...
+2025-09-04 19:45:22,715 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:45:22,742 - INFO - API调用成功，返回内容长度: 2211
+2025-09-04 19:45:22,743 - INFO - 翻译第 2/5 个文本块...
+2025-09-04 19:45:49,877 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:45:49,893 - INFO - API调用成功，返回内容长度: 2441
+2025-09-04 19:45:49,894 - INFO - 翻译第 3/5 个文本块...
+2025-09-04 19:46:21,683 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:46:21,701 - INFO - API调用成功，返回内容长度: 2118
+2025-09-04 19:46:21,702 - INFO - 翻译第 4/5 个文本块...
+2025-09-04 19:46:31,514 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:46:31,519 - INFO - API调用成功，返回内容长度: 1058
+2025-09-04 19:46:31,520 - INFO - 翻译第 5/5 个文本块...
+2025-09-04 19:46:32,565 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:46:32,566 - INFO - API调用成功，返回内容长度: 19
+2025-09-04 19:46:32,574 - INFO - 总结已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/DASE7503 Robotic system integration_summary.md
+2025-09-04 19:46:32,575 - INFO - 翻译已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/DASE7503 Robotic system integration_translation.md
+2025-09-04 19:46:32,575 - INFO - 课程 DASE7503 Robotic system integration AI处理完成
+2025-09-04 19:46:32,576 - INFO - 开始AI处理课程 DASE7507-1A Frontiers in robotics and intelligent systems，共 3 个txt文件
+2025-09-04 19:46:32,576 - INFO - 开始处理课程: DASE7507-1A Frontiers in robotics and intelligent systems
+2025-09-04 19:46:32,579 - INFO - 合并文本长度: 79354 字符
+2025-09-04 19:46:32,579 - INFO - 开始生成课程总结...
+2025-09-04 19:46:32,579 - INFO - 文本已分割为 11 个块
+2025-09-04 19:46:32,579 - INFO - 处理第 1/11 个文本块...
+2025-09-04 19:46:39,494 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:46:39,500 - INFO - API调用成功，返回内容长度: 802
+2025-09-04 19:46:39,500 - INFO - 处理第 2/11 个文本块...
+2025-09-04 19:46:48,967 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:46:48,988 - INFO - API调用成功，返回内容长度: 833
+2025-09-04 19:46:48,988 - INFO - 处理第 3/11 个文本块...
+2025-09-04 19:46:54,037 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:46:54,040 - INFO - API调用成功，返回内容长度: 809
+2025-09-04 19:46:54,040 - INFO - 处理第 4/11 个文本块...
+2025-09-04 19:47:01,630 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:47:01,697 - INFO - API调用成功，返回内容长度: 737
+2025-09-04 19:47:01,697 - INFO - 处理第 5/11 个文本块...
+2025-09-04 19:47:09,596 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:47:09,611 - INFO - API调用成功，返回内容长度: 867
+2025-09-04 19:47:09,611 - INFO - 处理第 6/11 个文本块...
+2025-09-04 19:47:15,560 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:47:15,565 - INFO - API调用成功，返回内容长度: 839
+2025-09-04 19:47:15,565 - INFO - 处理第 7/11 个文本块...
+2025-09-04 19:47:22,246 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:47:22,252 - INFO - API调用成功，返回内容长度: 802
+2025-09-04 19:47:22,252 - INFO - 处理第 8/11 个文本块...
+2025-09-04 19:48:07,910 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:48:07,932 - INFO - API调用成功，返回内容长度: 849
+2025-09-04 19:48:07,932 - INFO - 处理第 9/11 个文本块...
+2025-09-04 19:48:15,251 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:48:15,347 - INFO - API调用成功，返回内容长度: 885
+2025-09-04 19:48:15,359 - INFO - 处理第 10/11 个文本块...
+2025-09-04 19:48:24,921 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:48:24,934 - INFO - API调用成功，返回内容长度: 978
+2025-09-04 19:48:24,934 - INFO - 处理第 11/11 个文本块...
+2025-09-04 19:48:30,361 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:48:30,368 - INFO - API调用成功，返回内容长度: 766
+2025-09-04 19:48:47,313 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:48:47,319 - INFO - API调用成功，返回内容长度: 1381
+2025-09-04 19:48:47,319 - INFO - 开始翻译文本...
+2025-09-04 19:48:47,320 - INFO - 文本已分割为 11 个块
+2025-09-04 19:48:47,320 - INFO - 翻译第 1/11 个文本块...
+2025-09-04 19:49:03,877 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:49:03,893 - INFO - API调用成功，返回内容长度: 2487
+2025-09-04 19:49:03,893 - INFO - 翻译第 2/11 个文本块...
+2025-09-04 19:49:20,421 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:49:20,432 - INFO - API调用成功，返回内容长度: 2037
+2025-09-04 19:49:20,432 - INFO - 翻译第 3/11 个文本块...
+2025-09-04 19:49:21,892 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:49:21,897 - INFO - API调用成功，返回内容长度: 23
+2025-09-04 19:49:21,898 - INFO - 翻译第 4/11 个文本块...
+2025-09-04 19:49:36,025 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:49:36,062 - INFO - API调用成功，返回内容长度: 2260
+2025-09-04 19:49:36,063 - INFO - 翻译第 5/11 个文本块...
+2025-09-04 19:49:46,581 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:49:46,591 - INFO - API调用成功，返回内容长度: 1103
+2025-09-04 19:49:46,592 - INFO - 翻译第 6/11 个文本块...
+2025-09-04 19:50:09,125 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:50:09,136 - INFO - API调用成功，返回内容长度: 2114
+2025-09-04 19:50:09,136 - INFO - 翻译第 7/11 个文本块...
+2025-09-04 19:50:10,353 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:50:10,354 - INFO - API调用成功，返回内容长度: 20
+2025-09-04 19:50:10,354 - INFO - 翻译第 8/11 个文本块...
+2025-09-04 19:50:29,138 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:50:29,151 - INFO - API调用成功，返回内容长度: 2493
+2025-09-04 19:50:29,152 - INFO - 翻译第 9/11 个文本块...
+2025-09-04 19:57:52,720 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:57:52,825 - INFO - API调用成功，返回内容长度: 877
+2025-09-04 19:57:52,825 - INFO - 翻译第 10/11 个文本块...
+2025-09-04 19:58:07,350 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:58:07,357 - INFO - API调用成功，返回内容长度: 2318
+2025-09-04 19:58:07,357 - INFO - 翻译第 11/11 个文本块...
+2025-09-04 19:58:11,066 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 19:58:11,072 - INFO - API调用成功，返回内容长度: 556
+2025-09-04 19:58:11,085 - INFO - 总结已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/DASE7507-1A Frontiers in robotics and intelligent systems_summary.md
+2025-09-04 19:58:11,087 - INFO - 翻译已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/DASE7507-1A Frontiers in robotics and intelligent systems_translation.md
+2025-09-04 19:58:11,087 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems AI处理完成
+2025-09-04 19:58:11,089 - INFO - 课程 DASE7501-1A Robot modelling, planning and control 目录不存在，跳过AI处理
+2025-09-04 19:58:11,089 - INFO - 课程 DASE7137-1A Virtual reality and applications 目录不存在，跳过AI处理
+2025-09-04 19:58:11,089 - INFO - 课程 CIVL7023 Industrialized construction with automation and robotics 目录不存在，跳过AI处理
+2025-09-04 20:00:04,104 - INFO - 开始翻译文本...
+2025-09-04 20:00:05,781 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:00:05,791 - INFO - API调用成功，返回内容长度: 16
+2025-09-04 20:07:47,130 - INFO - 开始整理课堂笔记...
+2025-09-04 20:07:47,132 - INFO - 处理录音文件夹: 2025_09_04_16_31_内录_会议模式_录音
+2025-09-04 20:07:47,134 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 20:07:47,134 - INFO - 处理录音文件夹: 2025_09_04_11_23_内录_会议模式_录音
+2025-09-04 20:07:47,134 - INFO - 课程 DASE7503 Robotic system integration 找到 2 个文件
+2025-09-04 20:07:47,134 - INFO - 处理录音文件夹: 2025_09_04_17_06_内录_会议模式_录音
+2025-09-04 20:07:47,135 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 20:07:47,135 - INFO - 处理录音文件夹: 2025_09_04_10_25_内录_会议模式_录音_1
+2025-09-04 20:07:47,135 - INFO - 课程 DASE7503 Robotic system integration 找到 2 个文件
+2025-09-04 20:07:47,135 - INFO - 处理录音文件夹: 2025_09_04_15_02_内录_会议模式_录音
+2025-09-04 20:07:47,136 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 找到 2 个文件
+2025-09-04 20:07:47,136 - INFO - 正在整理课程: DASE7507-1A Frontiers in robotics and intelligent systems
+2025-09-04 20:07:47,137 - INFO - 移动文件: 2025_09_04_16_31_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_09_04_16_31_内录_会议模式_录音.wav
+2025-09-04 20:07:47,138 - INFO - 移动文件: 2025_09_04_16_31_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_09_04_16_31_内录_会议模式_录音.txt
+2025-09-04 20:07:47,138 - INFO - 移动文件: 2025_09_04_17_06_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_09_04_17_06_内录_会议模式_录音.txt
+2025-09-04 20:07:47,138 - INFO - 移动文件: 2025_09_04_17_06_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_09_04_17_06_内录_会议模式_录音.wav
+2025-09-04 20:07:47,139 - INFO - 移动文件: 2025_09_04_15_02_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/wav/2025_09_04_15_02_内录_会议模式_录音.wav
+2025-09-04 20:07:47,139 - INFO - 移动文件: 2025_09_04_15_02_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/raw_data/txt/2025_09_04_15_02_内录_会议模式_录音.txt
+2025-09-04 20:07:47,139 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems 整理完成
+2025-09-04 20:07:47,139 - INFO - 正在整理课程: DASE7503 Robotic system integration
+2025-09-04 20:07:47,140 - INFO - 移动文件: 2025_09_04_11_23_内录_会议模式_录音.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/wav/2025_09_04_11_23_内录_会议模式_录音.wav
+2025-09-04 20:07:47,140 - INFO - 移动文件: 2025_09_04_11_23_内录_会议模式_录音.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/txt/2025_09_04_11_23_内录_会议模式_录音.txt
+2025-09-04 20:07:47,140 - INFO - 移动文件: 2025_09_04_10_25_内录_会议模式_录音_1.wav -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/wav/2025_09_04_10_25_内录_会议模式_录音_1.wav
+2025-09-04 20:07:47,140 - INFO - 移动文件: 2025_09_04_10_25_内录_会议模式_录音_1.txt -> /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/txt/2025_09_04_10_25_内录_会议模式_录音_1.txt
+2025-09-04 20:07:47,140 - INFO - 课程 DASE7503 Robotic system integration 整理完成
+2025-09-04 20:07:47,141 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_16_31_内录_会议模式_录音
+2025-09-04 20:07:47,141 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_11_23_内录_会议模式_录音
+2025-09-04 20:07:47,142 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_17_06_内录_会议模式_录音
+2025-09-04 20:07:47,142 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_10_25_内录_会议模式_录音_1
+2025-09-04 20:07:47,142 - INFO - 已清理源目录: /Users/kangkanghaolan/Downloads/2025_09_04_15_02_内录_会议模式_录音
+2025-09-04 20:07:47,142 - INFO - 整理完成! 成功处理 2/2 个课程
+2025-09-04 20:07:56,378 - INFO - 配置已从文件加载: ai_config.json
+2025-09-04 20:08:01,329 - INFO - 开始AI处理课程 DASE7503 Robotic system integration，日期: 2025-09-04，共 2 个txt文件
+2025-09-04 20:08:01,331 - INFO - 开始处理会话: DASE7503 Robotic system integration_2025-09-04
+2025-09-04 20:08:01,332 - INFO - 开始处理课程: DASE7503 Robotic system integration
+2025-09-04 20:08:01,333 - INFO - 合并文本长度: 33923 字符，包含 2 个文件
+2025-09-04 20:08:01,333 - INFO - 开始生成课程总结...
+2025-09-04 20:08:01,333 - INFO - 文本已分割为 5 个块
+2025-09-04 20:08:01,333 - INFO - 处理第 1/5 个文本块...
+2025-09-04 20:08:07,138 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:08:07,181 - INFO - API调用成功，返回内容长度: 761
+2025-09-04 20:08:07,181 - INFO - 处理第 2/5 个文本块...
+2025-09-04 20:08:13,057 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:08:13,071 - INFO - API调用成功，返回内容长度: 717
+2025-09-04 20:08:13,071 - INFO - 处理第 3/5 个文本块...
+2025-09-04 20:08:22,333 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:08:22,339 - INFO - API调用成功，返回内容长度: 857
+2025-09-04 20:08:22,340 - INFO - 处理第 4/5 个文本块...
+2025-09-04 20:08:28,621 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:08:28,625 - INFO - API调用成功，返回内容长度: 826
+2025-09-04 20:08:28,625 - INFO - 处理第 5/5 个文本块...
+2025-09-04 20:08:38,032 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:08:38,039 - INFO - API调用成功，返回内容长度: 776
+2025-09-04 20:08:56,635 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:08:56,642 - INFO - API调用成功，返回内容长度: 1269
+2025-09-04 20:08:56,642 - INFO - 开始翻译文本...
+2025-09-04 20:08:56,643 - INFO - 文本已分割为 5 个块
+2025-09-04 20:08:56,644 - INFO - 翻译第 1/5 个文本块...
+2025-09-04 20:09:11,596 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:09:11,601 - INFO - API调用成功，返回内容长度: 2438
+2025-09-04 20:09:11,601 - INFO - 翻译第 2/5 个文本块...
+2025-09-04 20:09:26,108 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:09:26,112 - INFO - API调用成功，返回内容长度: 2387
+2025-09-04 20:09:26,112 - INFO - 翻译第 3/5 个文本块...
+2025-09-04 20:09:43,735 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:09:43,749 - INFO - API调用成功，返回内容长度: 2044
+2025-09-04 20:09:43,749 - INFO - 翻译第 4/5 个文本块...
+2025-09-04 20:09:58,617 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:09:58,626 - INFO - API调用成功，返回内容长度: 1620
+2025-09-04 20:09:58,627 - INFO - 翻译第 5/5 个文本块...
+2025-09-04 20:10:10,996 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:10:10,999 - INFO - API调用成功，返回内容长度: 3650
+2025-09-04 20:10:11,001 - INFO - 更新处理步骤: DASE7503 Robotic system integration_2025-09-04 -> saving_results
+2025-09-04 20:10:11,002 - INFO - 总结已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/DASE7503 Robotic system integration_2025_09_04_summary.md
+2025-09-04 20:10:11,002 - INFO - 翻译已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/DASE7503 Robotic system integration_2025_09_04_translation.md
+2025-09-04 20:10:11,003 - INFO - 完成处理会话: DASE7503 Robotic system integration_2025-09-04 (成功: True)
+2025-09-04 20:10:11,003 - INFO - 课程 DASE7503 Robotic system integration AI处理完成
+2025-09-04 20:10:11,003 - INFO - 开始AI处理课程 DASE7507-1A Frontiers in robotics and intelligent systems，日期: 2025-09-04，共 3 个txt文件
+2025-09-04 20:10:11,004 - INFO - 开始处理会话: DASE7507-1A Frontiers in robotics and intelligent systems_2025-09-04
+2025-09-04 20:10:11,004 - INFO - 开始处理课程: DASE7507-1A Frontiers in robotics and intelligent systems
+2025-09-04 20:10:11,006 - INFO - 合并文本长度: 79354 字符，包含 3 个文件
+2025-09-04 20:10:11,006 - INFO - 开始生成课程总结...
+2025-09-04 20:10:11,006 - INFO - 文本已分割为 11 个块
+2025-09-04 20:10:11,006 - INFO - 处理第 1/11 个文本块...
+2025-09-04 20:10:22,444 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:10:22,630 - INFO - API调用成功，返回内容长度: 855
+2025-09-04 20:10:22,631 - INFO - 处理第 2/11 个文本块...
+2025-09-04 20:10:34,645 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:10:34,657 - INFO - API调用成功，返回内容长度: 975
+2025-09-04 20:10:34,657 - INFO - 处理第 3/11 个文本块...
+2025-09-04 20:10:54,764 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:10:54,776 - INFO - API调用成功，返回内容长度: 848
+2025-09-04 20:10:54,776 - INFO - 处理第 4/11 个文本块...
+2025-09-04 20:11:00,914 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:01,055 - INFO - API调用成功，返回内容长度: 880
+2025-09-04 20:11:01,055 - INFO - 处理第 5/11 个文本块...
+2025-09-04 20:11:08,742 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:08,761 - INFO - API调用成功，返回内容长度: 688
+2025-09-04 20:11:08,761 - INFO - 处理第 6/11 个文本块...
+2025-09-04 20:11:13,215 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:13,218 - INFO - API调用成功，返回内容长度: 589
+2025-09-04 20:11:13,218 - INFO - 处理第 7/11 个文本块...
+2025-09-04 20:11:18,602 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:18,608 - INFO - API调用成功，返回内容长度: 754
+2025-09-04 20:11:18,609 - INFO - 处理第 8/11 个文本块...
+2025-09-04 20:11:25,140 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:25,154 - INFO - API调用成功，返回内容长度: 730
+2025-09-04 20:11:25,154 - INFO - 处理第 9/11 个文本块...
+2025-09-04 20:11:32,829 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:32,922 - INFO - API调用成功，返回内容长度: 855
+2025-09-04 20:11:32,932 - INFO - 处理第 10/11 个文本块...
+2025-09-04 20:11:51,558 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:51,581 - INFO - API调用成功，返回内容长度: 892
+2025-09-04 20:11:51,581 - INFO - 处理第 11/11 个文本块...
+2025-09-04 20:11:56,540 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:11:56,544 - INFO - API调用成功，返回内容长度: 612
+2025-09-04 20:12:09,172 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:12:09,190 - INFO - API调用成功，返回内容长度: 1084
+2025-09-04 20:12:09,191 - INFO - 开始翻译文本...
+2025-09-04 20:12:09,192 - INFO - 文本已分割为 11 个块
+2025-09-04 20:12:09,193 - INFO - 翻译第 1/11 个文本块...
+2025-09-04 20:12:35,090 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:12:35,105 - INFO - API调用成功，返回内容长度: 2538
+2025-09-04 20:12:35,105 - INFO - 翻译第 2/11 个文本块...
+2025-09-04 20:12:46,768 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:12:46,786 - INFO - API调用成功，返回内容长度: 1987
+2025-09-04 20:12:46,787 - INFO - 翻译第 3/11 个文本块...
+2025-09-04 20:13:02,992 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:13:03,002 - INFO - API调用成功，返回内容长度: 2316
+2025-09-04 20:13:03,002 - INFO - 翻译第 4/11 个文本块...
+2025-09-04 20:13:25,366 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:13:25,370 - INFO - API调用成功，返回内容长度: 2375
+2025-09-04 20:13:25,371 - INFO - 翻译第 5/11 个文本块...
+2025-09-04 20:13:42,395 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:13:42,403 - INFO - API调用成功，返回内容长度: 1404
+2025-09-04 20:13:42,404 - INFO - 翻译第 6/11 个文本块...
+2025-09-04 20:14:21,540 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:14:21,550 - INFO - API调用成功，返回内容长度: 2313
+2025-09-04 20:14:21,550 - INFO - 翻译第 7/11 个文本块...
+2025-09-04 20:14:22,331 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:14:22,332 - INFO - API调用成功，返回内容长度: 20
+2025-09-04 20:14:22,332 - INFO - 翻译第 8/11 个文本块...
+2025-09-04 20:14:24,105 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:14:24,107 - INFO - API调用成功，返回内容长度: 19
+2025-09-04 20:14:24,107 - INFO - 翻译第 9/11 个文本块...
+2025-09-04 20:15:15,068 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:15:15,084 - INFO - API调用成功，返回内容长度: 2162
+2025-09-04 20:15:15,085 - INFO - 翻译第 10/11 个文本块...
+2025-09-04 20:15:28,869 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:15:28,880 - INFO - API调用成功，返回内容长度: 2353
+2025-09-04 20:15:28,880 - INFO - 翻译第 11/11 个文本块...
+2025-09-04 20:15:41,260 - INFO - HTTP Request: POST https://az.gptplus5.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-04 20:15:41,270 - INFO - API调用成功，返回内容长度: 553
+2025-09-04 20:15:41,273 - INFO - 更新处理步骤: DASE7507-1A Frontiers in robotics and intelligent systems_2025-09-04 -> saving_results
+2025-09-04 20:15:41,276 - INFO - 总结已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/DASE7507-1A Frontiers in robotics and intelligent systems_2025_09_04_summary.md
+2025-09-04 20:15:41,277 - INFO - 翻译已保存: /Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7507-1A Frontiers in robotics and intelligent systems/DASE7507-1A Frontiers in robotics and intelligent systems_2025_09_04_translation.md
+2025-09-04 20:15:41,279 - INFO - 完成处理会话: DASE7507-1A Frontiers in robotics and intelligent systems_2025-09-04 (成功: True)
+2025-09-04 20:15:41,279 - INFO - 课程 DASE7507-1A Frontiers in robotics and intelligent systems AI处理完成

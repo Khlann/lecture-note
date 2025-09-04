@@ -37,7 +37,8 @@ def print_menu():
     print("2. 检查配置")
     print("3. 运行测试")
     print("4. 查看课程时间表")
-    print("5. 退出")
+    print("5. AI处理课程")
+    print("6. 退出")
     print("-" * 40)
 
 
@@ -148,6 +149,19 @@ def organize_lectures():
         return False
 
 
+def launch_ai_processor():
+    """启动AI处理器"""
+    print("\n🤖 启动AI处理器...")
+    
+    try:
+        import ai_processor
+        ai_processor.main()
+    except ImportError:
+        print("❌ 无法导入AI处理器模块")
+    except Exception as e:
+        print(f"❌ AI处理器启动失败: {e}")
+
+
 def main():
     """主程序"""
     print_banner()
@@ -156,7 +170,7 @@ def main():
         print_menu()
         
         try:
-            choice = input("请输入选项 (1-5): ").strip()
+            choice = input("请输入选项 (1-6): ").strip()
             
             if choice == '1':
                 organize_lectures()
@@ -167,6 +181,8 @@ def main():
             elif choice == '4':
                 show_course_schedule()
             elif choice == '5':
+                launch_ai_processor()
+            elif choice == '6':
                 print("\n👋 再见!")
                 break
             else:
