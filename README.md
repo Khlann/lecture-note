@@ -51,15 +51,44 @@ lecture_note/
 pip install -r requirements.txt
 ```
 
-### 2. 配置API密钥
+### 2. 配置个人信息
+
+#### 2.1 配置API密钥
 编辑 `src/config/ai_config.json` 文件，设置您的OpenAI API密钥：
 ```json
 {
   "api": {
-    "api_key": "your-api-key-here",
-    "base_url": "https://az.gptplus5.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "base_url": "https://your-api-endpoint.com/v1",
     "model": "gpt-4o"
   }
+}
+```
+注意base_url我用的不是官方的api，这个价格便宜所以用了这个。
+
+#### 2.2 配置文件路径
+编辑 `src/config/config.py` 文件，修改源文件路径和目标路径：
+```python
+# 路径配置 - 请根据您的实际路径修改
+SOURCE_PATH = Path("/path/to/your/downloads")  # 修改为您的下载目录
+TARGET_PATH = Path("/path/to/your/lecture_notes")  # 修改为您的笔记存储目录
+```
+
+#### 2.3 配置课程时间表
+编辑 `src/config/config.py` 文件中的 `COURSE_SCHEDULE` 字典，根据您的实际课程安排修改：
+```python
+COURSE_SCHEDULE = {
+    "课程名称1": {
+        "day": "周一",
+        "time": "09:00-11:00",
+        "description": "课程描述"
+    },
+    "课程名称2": {
+        "day": "周三", 
+        "time": "14:00-16:00",
+        "description": "课程描述"
+    }
+    # 添加更多课程...
 }
 ```
 
@@ -73,36 +102,38 @@ python -c "from src.core.main import main; main()"  # 基础整理
 python -c "from src.ai.ai_processor import main; main()"  # AI处理
 ```
 
-## 📚 课程时间表
+## 📚 课程时间表示例
 
 | 课程名称 | 时间 | 星期 |
 |---------|------|------|
-| DASE7503 Robotic system integration | 10:00-12:50 | 周四 |
-| DASE7507-1A Frontiers in robotics and intelligent systems | 15:00-17:50 | 周四 |
-| DASE7501-1A Robot modelling, planning and control | 19:00-21:50 | 周四 |
-| DASE7137-1A Virtual reality and applications | 15:00-17:50 | 周五 |
-| CIVL7023 Industrialized construction with automation and robotics | 19:00-21:20 | 周五 |
+| CS101 Introduction to Computer Science | 09:00-11:00 | 周一 |
+| MATH201 Linear Algebra | 14:00-16:00 | 周一 |
+| PHYS301 Quantum Physics | 10:00-12:00 | 周三 |
+| ENG401 Advanced English | 15:00-17:00 | 周五 |
+| ART501 Digital Design | 19:00-21:00 | 周五 |
+
+> **注意**: 以上为示例课程表，请根据您的实际课程安排修改 `src/config/config.py` 中的 `COURSE_SCHEDULE` 配置。
 
 ## 📂 文件结构
 
-### 源文件结构
+### 源文件结构示例
 ```
-/Users/kangkanghaolan/Downloads/
+/path/to/your/downloads/
 ├── 2025_09_04_10_25_内录_会议模式_录音_1/
 │   ├── 2025_09_04_10_25_内录_会议模式_录音_1.txt
 │   └── 2025_09_04_10_25_内录_会议模式_录音_1.wav
 └── ...
 ```
 
-### 目标文件结构
+### 目标文件结构示例
 ```
-/Users/kangkanghaolan/Documents/HKU/lecture_note/
-├── DASE7503 Robotic system integration/
-│   ├── DASE7503 Robotic system integration_2025_01_09_summary.md
-│   ├── DASE7503 Robotic system integration_2025_01_09_translation.md
-│   ├── DASE7503 Robotic system integration_2025_01_16_summary.md
-│   ├── DASE7503 Robotic system integration_2025_01_16_translation.md
-│   ├── DASE7503 Robotic system integration_processing_status.json
+/path/to/your/lecture_notes/
+├── CS101 Introduction to Computer Science/
+│   ├── CS101 Introduction to Computer Science_2025_01_09_summary.md
+│   ├── CS101 Introduction to Computer Science_2025_01_09_translation.md
+│   ├── CS101 Introduction to Computer Science_2025_01_16_summary.md
+│   ├── CS101 Introduction to Computer Science_2025_01_16_translation.md
+│   ├── CS101 Introduction to Computer Science_processing_status.json
 │   └── raw_data/
 │       ├── txt/
 │       │   ├── 2025_01_09_10_25_内录_会议模式_录音_1.txt
@@ -115,17 +146,18 @@ python -c "from src.ai.ai_processor import main; main()"  # AI处理
 
 ## 🔧 配置说明
 
-### 基础配置 (config.py)
-- 源文件路径: `/Users/kangkanghaolan/Downloads`
-- 目标路径: `/Users/kangkanghaolan/Documents/HKU/lecture_note`
-- 课程时间表配置
+### 基础配置 (src/config/config.py)
+- **源文件路径**: 修改 `SOURCE_PATH` 为您的下载目录
+- **目标路径**: 修改 `TARGET_PATH` 为您的笔记存储目录  
+- **课程时间表**: 修改 `COURSE_SCHEDULE` 字典配置您的课程安排
 
-### AI配置 (ai_config.json)
-- API端点: `https://az.gptplus5.com/v1`
-- 模型: `gpt-4o`
-- 最大Token: `4000`
-- 分块大小: `8000`字符
-- 分块重叠: `200`字符
+### AI配置 (src/config/ai_config.json)
+- **API端点**: 修改 `base_url` 为您的API服务地址
+- **API密钥**: 修改 `api_key` 为您的有效密钥
+- **模型**: 默认 `gpt-4o`，可根据需要调整
+- **最大Token**: 默认 `4000`，可根据需要调整
+- **分块大小**: 默认 `8000`字符，处理长文本时使用
+- **分块重叠**: 默认 `200`字符，确保内容连续性
 
 ## 🎯 使用方法
 
@@ -182,9 +214,32 @@ python -c "from src.ai.ai_processor import main; main()"
 - 支持同一课程多次上课的不同处理
 
 ### 自定义配置
-- 可修改课程时间表
-- 可调整AI模型参数
-- 可自定义Prompt模板
+
+#### 修改课程时间表
+1. 打开 `src/config/config.py` 文件
+2. 找到 `COURSE_SCHEDULE` 字典
+3. 按照以下格式添加或修改课程：
+```python
+"课程名称": {
+    "day": "星期X",        # 周一、周二、周三、周四、周五、周六、周日
+    "time": "HH:MM-HH:MM", # 时间格式，如 "09:00-11:00"
+    "description": "课程描述"
+}
+```
+
+#### 调整AI模型参数
+1. 打开 `src/config/ai_config.json` 文件
+2. 修改相关参数：
+   - `max_tokens`: 单次请求的最大token数
+   - `temperature`: 生成文本的随机性 (0.0-1.0)
+   - `chunk_size`: 文本分块大小
+   - `chunk_overlap`: 分块重叠字符数
+
+#### 自定义Prompt模板
+1. 打开 `src/config/ai_config.json` 文件
+2. 修改 `prompts` 部分：
+   - `summary`: 总结生成的提示词
+   - `translate`: 翻译的提示词
 
 ## ⚠️ 注意事项
 
