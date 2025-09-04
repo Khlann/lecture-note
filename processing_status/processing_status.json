@@ -3,21 +3,19 @@
     "DASE7503 Robotic system integration_2025-09-04": {
       "course_name": "DASE7503 Robotic system integration",
       "session_date": "2025-09-04",
-      "status": "completed",
-      "start_time": "2025-09-04 20:08:01",
+      "status": "processing",
+      "start_time": "2025-09-04 20:42:12",
       "txt_files": [
         "/Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/txt/2025_09_04_10_25_内录_会议模式_录音_1.txt",
         "/Users/kangkanghaolan/Documents/HKU/lecture_note/DASE7503 Robotic system integration/raw_data/txt/2025_09_04_11_23_内录_会议模式_录音.txt"
       ],
       "processed_files": [],
       "failed_files": [],
-      "current_step": "saving_results",
-      "summary_generated": true,
-      "translation_generated": true,
+      "current_step": "start",
+      "summary_generated": false,
+      "translation_generated": false,
       "error_count": 0,
-      "last_error": null,
-      "last_update": "2025-09-04 20:10:10",
-      "end_time": "2025-09-04 20:10:11"
+      "last_error": null
     },
     "DASE7507-1A Frontiers in robotics and intelligent systems_2025-09-04": {
       "course_name": "DASE7507-1A Frontiers in robotics and intelligent systems",
@@ -45,5 +43,5 @@
     "DASE7503 Robotic system integration_2025-09-04",
     "DASE7507-1A Frontiers in robotics and intelligent systems_2025-09-04"
   ],
-  "last_update": "2025-09-04 20:15:41"
+  "last_update": "2025-09-04 20:42:12"
 }

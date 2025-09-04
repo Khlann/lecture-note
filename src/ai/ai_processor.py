@@ -13,11 +13,11 @@ import logging
 # 添加当前目录到Python路径
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from main import LectureOrganizer
-from ai_agent import LectureAIAgent
-from ai_config import AIConfig
-from config import Config
-from processing_manager import ProcessingManager
+from src.core.main import LectureOrganizer
+from src.ai.ai_agent import LectureAIAgent
+from src.config.ai_config import AIConfig
+from src.config.config import Config
+from src.core.processing_manager import ProcessingManager
 
 # 配置日志
 logging.basicConfig(
@@ -48,9 +48,8 @@ def print_menu():
     print("3. 检查配置")
     print("4. 更新API配置")
     print("5. 更新Prompt")
-    print("6. 测试AI连接")
-    print("7. 查看课程列表")
-    print("8. 退出")
+    print("6. 查看课程列表")
+    print("7. 退出")
     print("-" * 40)
 
 
@@ -161,39 +160,6 @@ def update_prompt(ai_config: AIConfig):
         print("❌ Prompt不能为空")
 
 
-def test_ai_connection(ai_config: AIConfig):
-    """测试AI连接"""
-    print("\n🧪 测试AI连接...")
-    
-    # 检查配置
-    if not check_ai_config(ai_config):
-        print("❌ 配置检查失败，无法测试连接")
-        return
-    
-    try:
-        # 创建AI代理
-        api_config = ai_config.get_api_config()
-        ai_agent = LectureAIAgent(
-            api_key=api_config["api_key"],
-            base_url=api_config["base_url"]
-        )
-        
-        # 更新配置
-        ai_agent.model = api_config["model"]
-        ai_agent.max_tokens = api_config["max_tokens"]
-        
-        # 测试简单请求
-        test_text = "This is a test message for AI connection."
-        result = ai_agent.translate_text(test_text)
-        
-        if result:
-            print("✅ AI连接测试成功!")
-            print(f"测试结果: {result[:100]}...")
-        else:
-            print("❌ AI连接测试失败")
-            
-    except Exception as e:
-        print(f"❌ AI连接测试失败: {e}")
 
 
 def show_course_list():
@@ -327,7 +293,8 @@ def main():
     print_banner()
     
     # 加载AI配置
-    ai_config = AIConfig()
+    config_file_path = Path(__file__).parent.parent / "config" / "ai_config.json"
+    ai_config = AIConfig(str(config_file_path))
     
     # 从环境变量设置配置
     ai_config.setup_from_env()
@@ -339,7 +306,7 @@ def main():
         print_menu()
         
         try:
-            choice = input("请输入选项 (1-8): ").strip()
+            choice = input("请输入选项 (1-7): ").strip()
             
             if choice == '1':
                 # 检查配置
@@ -385,12 +352,9 @@ def main():
                 update_prompt(ai_config)
                 
             elif choice == '6':
-                test_ai_connection(ai_config)
-                
-            elif choice == '7':
                 show_course_list()
                 
-            elif choice == '8':
+            elif choice == '7':
                 print("\n👋 再见!")
                 break
                 
