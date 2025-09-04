@@ -1,7 +1,7 @@
 {
   "api": {
     "base_url": "https://az.gptplus5.com/v1",
-    "api_key": "sk-E0N5PJoic53rGB261192DcD56c2a42E890F4EbAaFb8b497b",
+    "api_key": "YOUR_API_KEY_HERE",
     "model": "gpt-4o",
     "max_tokens": 4000,
     "temperature": 0.3

@@ -11,9 +11,9 @@ from pathlib import Path
 class Config:
     """项目配置类"""
     
-    # 路径配置
-    SOURCE_PATH = Path("/Users/kangkanghaolan/Downloads")
-    TARGET_PATH = Path("/Users/kangkanghaolan/Documents/HKU/lecture_note")
+    # 路径配置 - 请根据您的实际路径修改
+    SOURCE_PATH = Path("/path/to/your/downloads")  # 修改为您的下载目录
+    TARGET_PATH = Path("/path/to/your/lecture_notes")  # 修改为您的笔记存储目录
     
     # 日志配置
     LOG_LEVEL = "INFO"
@@ -24,32 +24,32 @@ class Config:
     SUPPORTED_AUDIO_FORMATS = ['.wav', '.mp3', '.m4a']
     SUPPORTED_TEXT_FORMATS = ['.txt', '.doc', '.docx']
     
-    # 课程时间配置
+    # 课程时间配置 - 请根据您的实际课程表修改
     COURSE_SCHEDULE = {
-        "DASE7503 Robotic system integration": {
-            "day": "周四",
-            "time": "10:00-12:50",
-            "description": "机器人系统集成"
+        "CS101 Introduction to Computer Science": {
+            "day": "周一",
+            "time": "09:00-11:00",
+            "description": "计算机科学导论"
         },
-        "DASE7507-1A Frontiers in robotics and intelligent systems": {
-            "day": "周四", 
-            "time": "15:00-17:50",
-            "description": "机器人学与智能系统前沿"
+        "MATH201 Linear Algebra": {
+            "day": "周一", 
+            "time": "14:00-16:00",
+            "description": "线性代数"
         },
-        "DASE7501-1A Robot modelling, planning and control": {
-            "day": "周四",
-            "time": "19:00-21:50",
-            "description": "机器人建模、规划与控制"
+        "PHYS301 Quantum Physics": {
+            "day": "周三",
+            "time": "10:00-12:00",
+            "description": "量子物理学"
         },
-        "DASE7137-1A Virtual reality and applications": {
+        "ENG401 Advanced English": {
             "day": "周五",
-            "time": "15:00-17:50",
-            "description": "虚拟现实与应用"
+            "time": "15:00-17:00",
+            "description": "高级英语"
         },
-        "CIVL7023 Industrialized construction with automation and robotics": {
+        "ART501 Digital Design": {
             "day": "周五",
-            "time": "19:00-21:20",
-            "description": "自动化与机器人工业化建设"
+            "time": "19:00-21:00",
+            "description": "数字设计"
         }
     }
     
